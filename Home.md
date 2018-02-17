@@ -2,9 +2,12 @@
 
 Comentariile și numele variabilelor/funcțiilor/claselor/interfețelor/etc vor fi în engleză fiindcă altfel ar degenera într-o romgleză foarte mișto. 
 
+### Reguli generale pentru toate limbajele
+Vom folosi **camelCase**. Evitați sa puneți underscore în codul vostru. Evident, dacă funcția din librărie îl folosește, aia e, nu e nicio problemă.
+
 ### Unelte de folosit (va urma)
-Eclipse
-Git
+* Eclipse
+* Git
 
 ### Java
 
