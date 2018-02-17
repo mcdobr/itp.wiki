@@ -1,0 +1,15 @@
+# Pagina de wiki pt it-p
+
+Comentariile și numele variabilelor/funcțiilor/claselor/interfețelor/etc vor fi în engleză fiindcă altfel ar degenera într-o romgleză foarte mișto. 
+
+### Unelte de folosit (va urma)
+Eclipse
+Git
+
+### Java
+
+Voi seta proiectul (sau proiectele) astfel încât atunci când se dă save, codul să fie auto formatat după un anumit stil ca să fie codul consecvent cât de cât la toată lumea. Cel mai ok cred că ar fi cu 4 spații în loc de tab și unindent cu shift-tab.
+
+[Reguli de numire a variabilelor](http://www.oracle.com/technetwork/java/javase/documentation/codeconventions-135099.html)
+
+## VA URMA
