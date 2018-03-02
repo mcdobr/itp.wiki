@@ -16,4 +16,8 @@ Voi seta proiectul (sau proiectele) astfel încât atunci când se dă save, cod
 
 [Reguli de numire a variabilelor](http://www.oracle.com/technetwork/java/javase/documentation/codeconventions-135099.html)
 
+### Documentație
+
+Vom folosi LibreOffice 6.0.1 ca la SM-P pentru consecvență și template-ul dat la materia aia. Am să setez în .gitattributes să îl vadă ca fișier binar ca să nu facă chestii ciudate cu Line-Endings.
+
 ## VA URMA
