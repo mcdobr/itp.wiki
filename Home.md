@@ -8,6 +8,7 @@ Vom folosi **camelCase**. Evitați să puneți underscore în codul vostru (cons
 ### Unelte de folosit (va urma)
 * Eclipse
 * Git
+* Maven
 
 ### Java
 
