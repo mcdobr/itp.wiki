@@ -18,6 +18,6 @@ Voi seta proiectul (sau proiectele) astfel încât atunci când se dă save, cod
 
 ### Documentație
 
-Vom folosi LibreOffice 6.0.1 ca la SM-P pentru consecvență și template-ul dat la materia aia. Am să setez în .gitattributes să îl vadă ca fișier binar ca să nu facă chestii ciudate cu Line-Endings.
+Vom folosi LibreOffice 6.0.1 ca la SM-P pentru consecvență și template-ul dat la materia aia. Am să setez în `.gitattributes` să îl vadă ca fișier binar ca să nu facă chestii ciudate cu Line-Endings.
 
 ## VA URMA
