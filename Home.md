@@ -23,7 +23,7 @@ git branch nume_branch_nou_pe_care_vei_lucra
 Apoi verifici pe ce branch ești cu una dintre comenzile:
 ~~~
 git status // îți arată pe ce branch ești în momentul ăsta
-git branch // îți arată pe ce branch esți dar și ce branch-uri mai sunt
+git branch // îți arată pe ce branch ești dar și ce branch-uri mai sunt
 ~~~
 
 Apoi setezi branch-ul current pe unul din ele
