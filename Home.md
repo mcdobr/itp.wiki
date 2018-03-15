@@ -1,5 +1,8 @@
 # Pagina de wiki pt it-p
 
+### Referințe generale
+[Cursurile de IP](http://florinleon.byethost24.com/curs_ip.htm)
+
 ### Reguli generale pentru toate limbajele
 Comentariile și numele variabilelor/funcțiilor/claselor/interfețelor/etc vor fi în engleză fiindcă altfel ar degenera într-o romgleză foarte mișto.
 
