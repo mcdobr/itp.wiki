@@ -4,6 +4,8 @@
 
 [Curs PP despre UML](http://mike.tuiasi.ro/PP-04-UMLStudenti.pdf)
 
+[State vs activity](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/state-machine-diagram-vs-activity-diagram/)
+
 Diagramele să fie în **ENGLEZĂ** fiindcă vor fi legate de cod.
 
 Toate diagramele vor trebui să fie menținute pe parcursul proiectului. Mai mult ca sigur nevoile și așteptările legate de proiect se vor schimba cu timpul.
