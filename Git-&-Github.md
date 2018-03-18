@@ -27,6 +27,8 @@ git branch nume_branch
 git checkout nume_branch
 ~~~
 
+Acum dacă dai un `git status` vei putea verifica că te afli pe branch-ul local `nume_branch`.
+
 ~~~
 git add _nume_fisiere_de_adaugat_la_commit // setezi ce modificări vrei să fie adăugate la commit
 git commit -m "mesaj scurt și explicativ pt ce ai făcut" // efectiv creezi commit-ul (gândește-te la commit ca la un patch?)
