@@ -7,3 +7,5 @@
 [Cmder (un command line care nu te înnebunește pe Windows) - varianta full](http://cmder.net/)
 
 [Git](https://git-scm.com/download/win)
+
+[JDK 1.8.162 IMPORTANT 162, e mai jos, nu știu de ce](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
