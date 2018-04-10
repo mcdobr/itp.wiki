@@ -14,6 +14,9 @@ Vom folosi **camelCase**. Evitați să puneți underscore în codul vostru (cons
 * Eclipse
 * Git
 * Maven
+* ## MariaDB
+* JDK 1.8.162
+* cmder
 
 ### Git
 [Vezi aici](https://github.com/mcdobr/itp/wiki/Git-&-Github)
