@@ -13,10 +13,11 @@ Vom folosi **camelCase**. Evitați să puneți underscore în codul vostru (cons
 ### Unelte de folosit (va urma)
 * Eclipse
 * Git
-* Maven
-* ## MariaDB
+* Maven (vine cu eclipse)
+* MariaDB
 * JDK 1.8.162
 * cmder
+* Apache Tomcat9
 
 ### Git
 [Vezi aici](https://github.com/mcdobr/itp/wiki/Git-&-Github)
