@@ -1,4 +1,4 @@
-Importarea repository-ului în Eclipse
+# Importarea repository-ului în Eclipse
 
 `Import > Projects from Git > Clone URI > copiat URL la repo > toate branch-urile relevante (pot fi adăugate și mai târziu) > ... > Import existing eclipse projects > toate proiectele selectate > Finish`
 
