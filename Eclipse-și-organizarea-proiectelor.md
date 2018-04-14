@@ -1,6 +1,6 @@
 # Importarea repository-ului în Eclipse
 
-`Import > Projects from Git > Clone URI > copiat URL la repo > toate branch-urile relevante (pot fi adăugate și mai târziu) > ... > Import existing eclipse projects > toate proiectele selectate > Finish`
+`Import > Projects from Git > Clone URI > copiat URL (https://github.com/mcdobr/itp) la repo > toate branch-urile relevante (pot fi adăugate și mai târziu) > ... > Import existing eclipse projects > toate proiectele selectate > Finish`
 
 
 Acum ar trebui să ai 4 proiecte importante. `Selectează GreasyPopcorn, click dreapta > Maven > Update project > Check pe Force update of snapshots/releases > așteaptă`.
